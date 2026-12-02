@@ -1,0 +1,16 @@
+{
+  "name": "trailblaze-map",
+  "private": true,
+  "type": "module",
+  "description": "TrailBlaze's open road-hazard map for India: OpenStreetMap's permanent hazards and riders' shared ones, by area.",
+  "license": "ODbL-1.0",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "osm": "node tools/osm-hazards.mjs hazards.geojsonseq osm",
+    "riders": "node tools/rider-hazards.mjs riders"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.7",
+    "@noble/hashes": "1.8.0"
+  }
+}
