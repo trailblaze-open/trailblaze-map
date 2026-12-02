@@ -4,7 +4,7 @@ Road hazards for motorcycle riders in India, by area, updated daily, free for an
 
 | Folder | What | From |
 |---|---|---|
-| `osm/<xx>/<cell>.json` | Permanent hazards OpenStreetMap has: speed cameras, speed breakers and other traffic calming, toll booths, railway level crossings, fords, hazard signs, very rough roads. Each `{lat, lon, tags}` with the OpenStreetMap tags that matter. | [Geofabrik](https://download.geofabrik.de/asia/india.html)'s daily India extract of OpenStreetMap |
+| `osm/<xx>/<cell>.json` | Permanent hazards OpenStreetMap has: speed cameras, speed breakers and other traffic calming, toll booths, railway level crossings, fords, hazard signs, very rough roads. Each `{lat, lon, tags}` with the OpenStreetMap tags that matter. | OpenStreetMap's daily India extract ([OpenStreetMap France](https://download.openstreetmap.fr/extracts/asia/) or [Geofabrik](https://download.geofabrik.de/asia/india.html)) |
 | `riders/<xx>/<cell>.json` | Hazards TrailBlaze riders shared (potholes, flooding, accidents, police checks…), each the rider's whole signed record ([Nostr](https://github.com/nostr-protocol/nips/blob/master/01.md) kind 30111), so anyone can check it wasn't changed. Passing kinds leave when they're too old. | Public Nostr relays |
 | `osm/coverage.json` | The area `osm/` covers and when it was last built. A cell inside it with no file has no hazards. | |
 
