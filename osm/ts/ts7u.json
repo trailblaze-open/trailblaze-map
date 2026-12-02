@@ -1,0 +1,11 @@
+[
+{"lat":24.629575,"lon":72.916747,"tags":{"railway":"level_crossing"}},
+{"lat":24.63352,"lon":72.907085,"tags":{"barrier":"toll_booth","name":"Undavariya/ Sirohi"}},
+{"lat":24.633634,"lon":72.907027,"tags":{"barrier":"toll_booth","name":"Undavariya/ Sirohi"}},
+{"lat":24.712354,"lon":73.093689,"tags":{"barrier":"toll_booth","name":"Malera"}},
+{"lat":24.71242,"lon":73.093838,"tags":{"barrier":"toll_booth"}},
+{"lat":24.712426,"lon":73.093836,"tags":{"barrier":"toll_booth","name":"Malera"}},
+{"lat":24.719199,"lon":72.993638,"tags":{"railway":"level_crossing"}},
+{"lat":24.719259,"lon":72.993504,"tags":{"railway":"level_crossing"}},
+{"lat":24.720267,"lon":72.983361,"tags":{"ford":"yes"}}
+]

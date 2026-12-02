@@ -1,0 +1,22 @@
+[
+{"lat":19.18919,"lon":73.211138,"tags":{"railway":"level_crossing"}},
+{"lat":19.189214,"lon":73.211163,"tags":{"railway":"level_crossing"}},
+{"lat":19.213519,"lon":73.175568,"tags":{"railway":"level_crossing"}},
+{"lat":19.213563,"lon":73.175569,"tags":{"railway":"level_crossing"}},
+{"lat":19.230929,"lon":73.125917,"tags":{"railway":"level_crossing"}},
+{"lat":19.234334,"lon":73.139885,"tags":{"railway":"level_crossing"}},
+{"lat":19.234379,"lon":73.139871,"tags":{"railway":"level_crossing"}},
+{"lat":19.235384,"lon":73.140343,"tags":{"railway":"level_crossing"}},
+{"lat":19.235433,"lon":73.140374,"tags":{"railway":"level_crossing"}},
+{"lat":19.258107,"lon":73.235194,"tags":{"barrier":"toll_booth"}},
+{"lat":19.258168,"lon":73.234876,"tags":{"barrier":"toll_booth"}},
+{"lat":19.259696,"lon":73.225719,"tags":{"barrier":"toll_booth"}},
+{"lat":19.259706,"lon":73.225448,"tags":{"barrier":"toll_booth"}},
+{"lat":19.270009,"lon":73.173908,"tags":{"railway":"level_crossing"}},
+{"lat":19.270036,"lon":73.173872,"tags":{"railway":"level_crossing"}},
+{"lat":19.293812,"lon":73.202487,"tags":{"railway":"level_crossing"}},
+{"lat":19.293824,"lon":73.202426,"tags":{"railway":"level_crossing"}},
+{"lat":19.303613,"lon":73.294662,"tags":{"highway":"crossing","traffic_calming":"table"}},
+{"lat":19.326841,"lon":73.201394,"tags":{"barrier":"toll_booth","name":"Samruddhi Mahamarg exit toll"}},
+{"lat":19.327373,"lon":73.201346,"tags":{"barrier":"toll_booth","name":"Samruddhi Mahamarg Entry toll"}}
+]

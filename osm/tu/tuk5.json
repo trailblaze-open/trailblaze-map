@@ -1,0 +1,17 @@
+[
+{"lat":24.435963,"lon":84.634087,"tags":{"ford":"yes"}},
+{"lat":24.438979,"lon":84.398263,"tags":{"ford":"yes"}},
+{"lat":24.468653,"lon":84.602979,"tags":{"ford":"yes"}},
+{"lat":24.508993,"lon":84.67065,"tags":{"ford":"yes"}},
+{"lat":24.515071,"lon":84.712384,"tags":{"ford":"yes"}},
+{"lat":24.527823,"lon":84.577204,"tags":{"ford":"yes"}},
+{"lat":24.528799,"lon":84.580563,"tags":{"ford":"yes"}},
+{"lat":24.537833,"lon":84.602334,"tags":{"ford":"yes"}},
+{"lat":24.539485,"lon":84.604445,"tags":{"ford":"yes"}},
+{"lat":24.545015,"lon":84.618908,"tags":{"ford":"yes"}},
+{"lat":24.548387,"lon":84.620792,"tags":{"ford":"yes"}},
+{"lat":24.55778,"lon":84.640552,"tags":{"ford":"yes"}},
+{"lat":24.561689,"lon":84.639796,"tags":{"ford":"yes"}},
+{"lat":24.599462,"lon":84.702729,"tags":{"barrier":"toll_booth","name":"Sawkala"}},
+{"lat":24.599672,"lon":84.702825,"tags":{"barrier":"toll_booth","name":"Sawkala"}}
+]

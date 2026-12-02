@@ -1,0 +1,14 @@
+[
+{"lat":30.432337,"lon":75.54677,"tags":{"ford":"yes"}},
+{"lat":30.435888,"lon":75.359781,"tags":{"barrier":"toll_booth"}},
+{"lat":30.436071,"lon":75.359307,"tags":{"barrier":"toll_booth"}},
+{"lat":30.436798,"lon":75.523257,"tags":{"ford":"yes"}},
+{"lat":30.438347,"lon":75.361182,"tags":{"barrier":"toll_booth"}},
+{"lat":30.438579,"lon":75.360722,"tags":{"barrier":"toll_booth"}},
+{"lat":30.459795,"lon":75.566996,"tags":{"ford":"yes"}},
+{"lat":30.469937,"lon":75.567175,"tags":{"ford":"yes"}},
+{"lat":30.509249,"lon":75.23894,"tags":{"ford":"yes"}},
+{"lat":30.548575,"lon":75.57612,"tags":{"barrier":"toll_booth","name":"Rohan Rajdeep Toll Plaza"}},
+{"lat":30.554562,"lon":75.409471,"tags":{"ford":"yes"}},
+{"lat":30.555208,"lon":75.341025,"tags":{"ford":"yes"}}
+]

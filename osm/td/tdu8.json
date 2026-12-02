@@ -1,0 +1,21 @@
+[
+{"lat":15.474566,"lon":73.963923,"tags":{"traffic_calming":"bump"}},
+{"lat":15.475267,"lon":73.963748,"tags":{"traffic_calming":"bump"}},
+{"lat":15.498338,"lon":73.831641,"tags":{"traffic_calming":"bump","name":"Joseph's Bar"}},
+{"lat":15.510028,"lon":73.925468,"tags":{"railway":"level_crossing"}},
+{"lat":15.512432,"lon":73.867522,"tags":{"ford":"yes"}},
+{"lat":15.518124,"lon":73.829197,"tags":{"traffic_calming":"hump"}},
+{"lat":15.56281,"lon":73.910705,"tags":{"railway":"level_crossing"}},
+{"lat":15.57245,"lon":73.904119,"tags":{"railway":"level_crossing"}},
+{"lat":15.583625,"lon":74.139079,"tags":{"ford":"yes"}},
+{"lat":15.583926,"lon":73.903063,"tags":{"railway":"level_crossing"}},
+{"lat":15.59983,"lon":73.829419,"tags":{"traffic_calming":"hump"}},
+{"lat":15.600247,"lon":73.8299,"tags":{"traffic_calming":"hump"}},
+{"lat":15.604841,"lon":73.830299,"tags":{"traffic_calming":"bump"}},
+{"lat":15.605339,"lon":73.894118,"tags":{"railway":"level_crossing"}},
+{"lat":15.607002,"lon":73.829691,"tags":{"traffic_calming":"bump"}},
+{"lat":15.607428,"lon":73.8298,"tags":{"traffic_calming":"bump"}},
+{"lat":15.610456,"lon":73.829579,"tags":{"traffic_calming":"bump"}},
+{"lat":15.610948,"lon":73.829412,"tags":{"traffic_calming":"bump"}},
+{"lat":15.612732,"lon":73.828716,"tags":{"traffic_calming":"hump"}}
+]

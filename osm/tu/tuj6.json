@@ -1,0 +1,14 @@
+[
+{"lat":22.86991,"lon":86.215854,"tags":{"ford":"yes"}},
+{"lat":22.947749,"lon":86.479322,"tags":{"ford":"yes"}},
+{"lat":22.95242,"lon":86.469519,"tags":{"ford":"yes"}},
+{"lat":22.986615,"lon":86.134843,"tags":{"railway":"level_crossing"}},
+{"lat":22.986655,"lon":86.134813,"tags":{"railway":"level_crossing"}},
+{"lat":22.996994,"lon":86.145952,"tags":{"railway":"level_crossing"}},
+{"lat":22.997015,"lon":86.145924,"tags":{"railway":"level_crossing"}},
+{"lat":22.997038,"lon":86.145892,"tags":{"railway":"level_crossing"}},
+{"lat":22.997065,"lon":86.145856,"tags":{"railway":"level_crossing"}},
+{"lat":23.004646,"lon":86.153539,"tags":{"railway":"level_crossing"}},
+{"lat":23.015391,"lon":86.165841,"tags":{"railway":"level_crossing"}},
+{"lat":23.021622,"lon":86.173613,"tags":{"railway":"level_crossing"}}
+]

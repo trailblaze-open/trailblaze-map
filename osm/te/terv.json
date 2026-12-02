@@ -1,0 +1,10 @@
+[
+{"lat":19.241733,"lon":78.452739,"tags":{"ford":"yes"}},
+{"lat":19.243074,"lon":78.467099,"tags":{"ford":"yes"}},
+{"lat":19.279924,"lon":78.409297,"tags":{"barrier":"toll_booth","name":"Rolmamda"}},
+{"lat":19.280102,"lon":78.409424,"tags":{"barrier":"toll_booth","name":"Rolmamda"}},
+{"lat":19.280156,"lon":78.409357,"tags":{"barrier":"toll_booth","name":"Rolmamda Toll"}},
+{"lat":19.318848,"lon":78.578229,"tags":{"ford":"yes"}},
+{"lat":19.319603,"lon":78.578204,"tags":{"ford":"yes"}},
+{"lat":19.325207,"lon":78.573702,"tags":{"ford":"yes"}}
+]

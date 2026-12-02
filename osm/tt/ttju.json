@@ -1,0 +1,10 @@
+[
+{"lat":28.909804,"lon":75.601883,"tags":{"railway":"level_crossing"}},
+{"lat":28.913775,"lon":75.730623,"tags":{"ford":"yes"}},
+{"lat":28.914722,"lon":75.935757,"tags":{"ford":"yes"}},
+{"lat":28.92173,"lon":75.607172,"tags":{"railway":"level_crossing"}},
+{"lat":28.953853,"lon":75.618576,"tags":{"railway":"level_crossing"}},
+{"lat":28.967144,"lon":75.625449,"tags":{"railway":"level_crossing"}},
+{"lat":28.998037,"lon":75.604281,"tags":{"barrier":"toll_booth","name":"Chaudhriwas"}},
+{"lat":28.998091,"lon":75.604536,"tags":{"barrier":"toll_booth","name":"Chaudhriwas"}}
+]

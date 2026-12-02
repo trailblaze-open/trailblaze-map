@@ -1,0 +1,21 @@
+[
+{"lat":28.479763,"lon":80.937814,"tags":{"hazard":"flood","name":"Puliyapur"}},
+{"lat":28.481494,"lon":80.931242,"tags":{"hazard":"dangerous_road","name":"Ganeshman Chok Charra"}},
+{"lat":28.485563,"lon":80.932546,"tags":{"hazard":"flood","name":"Siradhani Basti"}},
+{"lat":28.485719,"lon":80.925111,"tags":{"hazard":"dangerous_road","name":"Badkapurwa Chok Charra"}},
+{"lat":28.486001,"lon":81.028561,"tags":{"hazard":"flood","name":"Flood Temporary Shelter, Godchaura"}},
+{"lat":28.486438,"lon":80.960505,"tags":{"hazard":"dangerous_flood"}},
+{"lat":28.490827,"lon":80.927425,"tags":{"hazard":"dangerous_windstorm","name":"Windstorm Prone Area, Bhruwa"}},
+{"lat":28.498356,"lon":80.910806,"tags":{"hazard":"flood","name":"Himmatpur"}},
+{"lat":28.504156,"lon":80.984973,"tags":{"ford":"yes"}},
+{"lat":28.509516,"lon":80.886903,"tags":{"ford":"yes"}},
+{"lat":28.509651,"lon":80.881912,"tags":{"ford":"yes"}},
+{"lat":28.509928,"lon":80.885962,"tags":{"ford":"yes"}},
+{"lat":28.518506,"lon":80.937964,"tags":{"hazard":"flood","name":"Duban Kshetra Kudi"}},
+{"lat":28.518971,"lon":80.860773,"tags":{"ford":"yes"}},
+{"lat":28.520874,"lon":81.087334,"tags":{"ford":"yes"}},
+{"lat":28.524348,"lon":81.089429,"tags":{"ford":"yes"}},
+{"lat":28.549621,"lon":81.066771,"tags":{"ford":"yes"}},
+{"lat":28.582981,"lon":81.135357,"tags":{"ford":"yes"}},
+{"lat":28.639976,"lon":80.906276,"tags":{"ford":"yes"}}
+]

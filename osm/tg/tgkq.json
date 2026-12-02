@@ -1,0 +1,22 @@
+[
+{"lat":19.340393,"lon":84.809695,"tags":{"ford":"yes"}},
+{"lat":19.345375,"lon":84.885868,"tags":{"railway":"level_crossing"}},
+{"lat":19.350684,"lon":84.893632,"tags":{"railway":"level_crossing"}},
+{"lat":19.350717,"lon":84.893605,"tags":{"railway":"level_crossing"}},
+{"lat":19.360425,"lon":84.968466,"tags":{"railway":"level_crossing"}},
+{"lat":19.360493,"lon":84.968471,"tags":{"railway":"level_crossing"}},
+{"lat":19.360501,"lon":84.968471,"tags":{"railway":"level_crossing"}},
+{"lat":19.360544,"lon":84.968474,"tags":{"railway":"level_crossing"}},
+{"lat":19.361312,"lon":84.992021,"tags":{"railway":"level_crossing"}},
+{"lat":19.361361,"lon":84.992022,"tags":{"railway":"level_crossing"}},
+{"lat":19.363558,"lon":84.939315,"tags":{"railway":"level_crossing"}},
+{"lat":19.363599,"lon":84.939314,"tags":{"railway":"level_crossing"}},
+{"lat":19.363746,"lon":84.911867,"tags":{"railway":"level_crossing"}},
+{"lat":19.363776,"lon":84.911834,"tags":{"railway":"level_crossing"}},
+{"lat":19.369294,"lon":84.972085,"tags":{"highway":"residential","smoothness":"very_bad","name":"Panchayat Resourse - Chikalkhandi Road"}},
+{"lat":19.377986,"lon":84.834783,"tags":{"ford":"yes"}},
+{"lat":19.393368,"lon":85.042624,"tags":{"railway":"level_crossing"}},
+{"lat":19.393435,"lon":85.042567,"tags":{"railway":"level_crossing"}},
+{"lat":19.42455,"lon":85.010105,"tags":{"highway":"track","smoothness":"very_bad"}},
+{"lat":19.424921,"lon":84.958373,"tags":{"ford":"yes"}}
+]

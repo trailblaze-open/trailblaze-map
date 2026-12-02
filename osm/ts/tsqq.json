@@ -1,0 +1,12 @@
+[
+{"lat":25.012195,"lon":76.579588,"tags":{"railway":"level_crossing"}},
+{"lat":25.012224,"lon":76.579649,"tags":{"railway":"level_crossing"}},
+{"lat":25.061517,"lon":76.551584,"tags":{"railway":"level_crossing"}},
+{"lat":25.061544,"lon":76.551627,"tags":{"railway":"level_crossing"}},
+{"lat":25.093049,"lon":76.509809,"tags":{"railway":"level_crossing"}},
+{"lat":25.093115,"lon":76.509861,"tags":{"railway":"level_crossing"}},
+{"lat":25.108623,"lon":76.485277,"tags":{"railway":"level_crossing"}},
+{"lat":25.120628,"lon":76.456545,"tags":{"railway":"level_crossing"}},
+{"lat":25.121727,"lon":76.573163,"tags":{"barrier":"toll_booth","name":"Fatehpur"}},
+{"lat":25.121854,"lon":76.57303,"tags":{"barrier":"toll_booth","name":"Fatehpur"}}
+]

@@ -1,0 +1,15 @@
+[
+{"lat":11.250163,"lon":77.055511,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":11.251802,"lon":77.265486,"tags":{"ford":"yes"}},
+{"lat":11.269592,"lon":77.008217,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":11.275177,"lon":76.995608,"tags":{"ford":"yes"}},
+{"lat":11.281446,"lon":77.001125,"tags":{"ford":"yes"}},
+{"lat":11.281902,"lon":77.002413,"tags":{"ford":"yes"}},
+{"lat":11.28354,"lon":77.011097,"tags":{"ford":"yes"}},
+{"lat":11.311261,"lon":76.998605,"tags":{"traffic_calming":"bump"}},
+{"lat":11.321888,"lon":77.042488,"tags":{"traffic_calming":"bump"}},
+{"lat":11.321906,"lon":77.042113,"tags":{"traffic_calming":"bump"}},
+{"lat":11.328817,"lon":77.036888,"tags":{"traffic_calming":"bump"}},
+{"lat":11.339467,"lon":77.01544,"tags":{"ford":"yes"}},
+{"lat":11.34239,"lon":77.160434,"tags":{"traffic_calming":"bump"}}
+]

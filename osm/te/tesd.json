@@ -1,0 +1,16 @@
+[
+{"lat":20.045642,"lon":73.97192,"tags":{"railway":"level_crossing"}},
+{"lat":20.045752,"lon":73.971886,"tags":{"railway":"level_crossing"}},
+{"lat":20.064025,"lon":74.010194,"tags":{"railway":"level_crossing"}},
+{"lat":20.064062,"lon":74.010165,"tags":{"railway":"level_crossing"}},
+{"lat":20.073408,"lon":74.029773,"tags":{"railway":"level_crossing"}},
+{"lat":20.07346,"lon":74.02973,"tags":{"railway":"level_crossing"}},
+{"lat":20.095036,"lon":74.079199,"tags":{"railway":"level_crossing"}},
+{"lat":20.095067,"lon":74.079124,"tags":{"railway":"level_crossing"}},
+{"lat":20.114348,"lon":74.122528,"tags":{"railway":"level_crossing"}},
+{"lat":20.114398,"lon":74.1225,"tags":{"railway":"level_crossing"}},
+{"lat":20.131147,"lon":73.929641,"tags":{"ford":"yes"}},
+{"lat":20.141544,"lon":73.976564,"tags":{"barrier":"toll_booth","name":"Pimpalgaon"}},
+{"lat":20.141919,"lon":73.976331,"tags":{"barrier":"toll_booth","name":"Pimpalgaon"}},
+{"lat":20.208443,"lon":73.97845,"tags":{"ford":"yes"}}
+]

@@ -1,0 +1,10 @@
+[
+{"lat":23.453728,"lon":70.693238,"tags":{"railway":"level_crossing"}},
+{"lat":23.490319,"lon":70.942769,"tags":{"barrier":"toll_booth","name":"Makhel"}},
+{"lat":23.49035,"lon":70.778334,"tags":{"railway":"level_crossing"}},
+{"lat":23.490462,"lon":70.942617,"tags":{"barrier":"toll_booth","name":"Makhel"}},
+{"lat":23.492267,"lon":70.783598,"tags":{"railway":"level_crossing"}},
+{"lat":23.517643,"lon":70.833596,"tags":{"railway":"level_crossing"}},
+{"lat":23.533603,"lon":70.877615,"tags":{"railway":"level_crossing"}},
+{"lat":23.543521,"lon":70.960959,"tags":{"railway":"level_crossing"}}
+]

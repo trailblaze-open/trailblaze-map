@@ -1,0 +1,14 @@
+[
+{"lat":22.188032,"lon":79.680489,"tags":{"ford":"yes"}},
+{"lat":22.188724,"lon":79.671482,"tags":{"ford":"yes"}},
+{"lat":22.195503,"lon":79.714076,"tags":{"ford":"yes"}},
+{"lat":22.215004,"lon":79.613095,"tags":{"ford":"yes"}},
+{"lat":22.22391,"lon":79.703748,"tags":{"ford":"yes"}},
+{"lat":22.244769,"lon":79.621771,"tags":{"ford":"yes"}},
+{"lat":22.269696,"lon":79.545171,"tags":{"barrier":"toll_booth","name":"Allonia"}},
+{"lat":22.269708,"lon":79.545054,"tags":{"barrier":"toll_booth","name":"Allonia"}},
+{"lat":22.278872,"lon":79.79034,"tags":{"railway":"level_crossing"}},
+{"lat":22.287844,"lon":79.800377,"tags":{"railway":"level_crossing"}},
+{"lat":22.306229,"lon":79.659084,"tags":{"ford":"yes"}},
+{"lat":22.315735,"lon":79.67945,"tags":{"ford":"yes"}}
+]

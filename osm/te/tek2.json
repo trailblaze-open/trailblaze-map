@@ -1,0 +1,14 @@
+[
+{"lat":18.328754,"lon":73.773521,"tags":{"highway":"path","smoothness":"impassable"}},
+{"lat":18.368835,"lon":73.637038,"tags":{"ford":"yes"}},
+{"lat":18.44365,"lon":73.788554,"tags":{"traffic_calming":"bump"}},
+{"lat":18.444795,"lon":73.764754,"tags":{"ford":"yes"}},
+{"lat":18.44917,"lon":73.486407,"tags":{"ford":"yes"}},
+{"lat":18.45567,"lon":73.774546,"tags":{"traffic_calming":"bump"}},
+{"lat":18.455788,"lon":73.77502,"tags":{"traffic_calming":"bump"}},
+{"lat":18.455816,"lon":73.77463,"tags":{"traffic_calming":"bump"}},
+{"lat":18.456313,"lon":73.776298,"tags":{"traffic_calming":"bump"}},
+{"lat":18.456387,"lon":73.776578,"tags":{"traffic_calming":"bump"}},
+{"lat":18.456666,"lon":73.777774,"tags":{"traffic_calming":"bump"}},
+{"lat":18.456725,"lon":73.778042,"tags":{"traffic_calming":"bump"}}
+]

@@ -1,0 +1,16 @@
+[
+{"lat":26.392981,"lon":76.024688,"tags":{"ford":"yes"}},
+{"lat":26.495181,"lon":76.256214,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.495208,"lon":76.256574,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.495417,"lon":76.256166,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.495722,"lon":76.256102,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.495775,"lon":76.256464,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.496105,"lon":76.256402,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.496227,"lon":76.256011,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.496344,"lon":76.256353,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":26.500478,"lon":75.998539,"tags":{"barrier":"toll_booth"}},
+{"lat":26.524298,"lon":76.248479,"tags":{"barrier":"toll_booth"}},
+{"lat":26.524957,"lon":76.251485,"tags":{"barrier":"toll_booth"}},
+{"lat":26.528265,"lon":76.247645,"tags":{"barrier":"toll_booth"}},
+{"lat":26.528891,"lon":76.250946,"tags":{"barrier":"toll_booth"}}
+]

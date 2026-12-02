@@ -1,0 +1,10 @@
+[
+{"lat":27.42931,"lon":75.489795,"tags":{"railway":"level_crossing"}},
+{"lat":27.44008,"lon":75.473932,"tags":{"railway":"level_crossing"}},
+{"lat":27.449831,"lon":75.459395,"tags":{"railway":"level_crossing"}},
+{"lat":27.454236,"lon":75.452884,"tags":{"railway":"level_crossing"}},
+{"lat":27.459873,"lon":75.442546,"tags":{"railway":"level_crossing"}},
+{"lat":27.507938,"lon":75.344279,"tags":{"barrier":"toll_booth","name":"Akhepura"}},
+{"lat":27.508154,"lon":75.344403,"tags":{"barrier":"toll_booth","name":"Akhepura"}},
+{"lat":27.565626,"lon":75.242307,"tags":{"railway":"level_crossing"}}
+]

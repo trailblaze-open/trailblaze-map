@@ -1,0 +1,15 @@
+[
+{"lat":28.006876,"lon":77.332916,"tags":{"barrier":"toll_booth","name":"Srinagar - Kanyakumari Highway"}},
+{"lat":28.023091,"lon":77.113457,"tags":{"barrier":"toll_booth"}},
+{"lat":28.023629,"lon":77.112105,"tags":{"barrier":"toll_booth"}},
+{"lat":28.05995,"lon":77.130961,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":28.059971,"lon":77.131403,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":28.060449,"lon":77.13099,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":28.060467,"lon":77.13143,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":28.075738,"lon":77.048511,"tags":{"ford":"yes"}},
+{"lat":28.098157,"lon":77.325264,"tags":{"barrier":"toll_booth"}},
+{"lat":28.100176,"lon":77.333724,"tags":{"barrier":"toll_booth"}},
+{"lat":28.101531,"lon":77.334655,"tags":{"barrier":"toll_booth"}},
+{"lat":28.102216,"lon":77.305071,"tags":{"barrier":"toll_booth"}},
+{"lat":28.102375,"lon":77.305134,"tags":{"barrier":"toll_booth"}}
+]

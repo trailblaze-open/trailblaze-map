@@ -1,0 +1,13 @@
+[
+{"lat":17.825949,"lon":73.613277,"tags":{"ford":"yes"}},
+{"lat":17.837199,"lon":73.539237,"tags":{"ford":"yes"}},
+{"lat":17.8411,"lon":73.537241,"tags":{"ford":"yes"}},
+{"lat":17.864316,"lon":73.601358,"tags":{"ford":"yes"}},
+{"lat":17.866085,"lon":73.533083,"tags":{"ford":"yes"}},
+{"lat":17.870069,"lon":73.608572,"tags":{"ford":"yes"}},
+{"lat":17.886619,"lon":73.584482,"tags":{"ford":"yes"}},
+{"lat":17.886752,"lon":73.579336,"tags":{"ford":"yes"}},
+{"lat":17.88689,"lon":73.577011,"tags":{"ford":"yes"}},
+{"lat":17.92282,"lon":73.78693,"tags":{"barrier":"toll_booth","name":"Toll Boooth"}},
+{"lat":17.922934,"lon":73.800341,"tags":{"barrier":"toll_booth"}}
+]

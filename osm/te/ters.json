@@ -1,0 +1,13 @@
+[
+{"lat":19.026549,"lon":78.362582,"tags":{"barrier":"toll_booth","name":"Gamjal"}},
+{"lat":19.026634,"lon":78.362855,"tags":{"barrier":"toll_booth","name":"Gamjal"}},
+{"lat":19.082933,"lon":78.355288,"tags":{"ford":"yes"}},
+{"lat":19.09355,"lon":78.307558,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.09369,"lon":78.307007,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.094094,"lon":78.304963,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.094179,"lon":78.304352,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.098977,"lon":78.213416,"tags":{"barrier":"toll_booth"}},
+{"lat":19.103345,"lon":78.092874,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.103418,"lon":78.092886,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":19.103431,"lon":78.09227,"tags":{"traffic_calming":"rumble_strip"}}
+]

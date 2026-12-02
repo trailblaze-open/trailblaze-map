@@ -1,0 +1,14 @@
+[
+{"lat":23.74009,"lon":71.696959,"tags":{"ford":"yes"}},
+{"lat":23.747765,"lon":71.718614,"tags":{"ford":"yes"}},
+{"lat":23.79116,"lon":71.427634,"tags":{"barrier":"toll_booth","name":"Varahi"}},
+{"lat":23.791305,"lon":71.427629,"tags":{"barrier":"toll_booth","name":"Varahi"}},
+{"lat":23.800081,"lon":71.429836,"tags":{"railway":"level_crossing"}},
+{"lat":23.804081,"lon":71.4539,"tags":{"railway":"level_crossing"}},
+{"lat":23.815236,"lon":71.521416,"tags":{"railway":"level_crossing"}},
+{"lat":23.836594,"lon":71.582055,"tags":{"railway":"level_crossing"}},
+{"lat":23.842351,"lon":71.585341,"tags":{"railway":"level_crossing"}},
+{"lat":23.873868,"lon":71.588382,"tags":{"railway":"level_crossing"}},
+{"lat":23.887449,"lon":71.589176,"tags":{"railway":"level_crossing"}},
+{"lat":23.896861,"lon":71.589752,"tags":{"railway":"level_crossing"}}
+]

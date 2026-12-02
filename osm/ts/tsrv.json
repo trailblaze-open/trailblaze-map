@@ -1,0 +1,14 @@
+[
+{"lat":24.788898,"lon":78.448148,"tags":{"barrier":"toll_booth","name":"Vighaket"}},
+{"lat":24.789598,"lon":78.448799,"tags":{"barrier":"toll_booth","name":"Vighaket"}},
+{"lat":24.875917,"lon":78.400679,"tags":{"railway":"level_crossing"}},
+{"lat":24.875918,"lon":78.400639,"tags":{"railway":"level_crossing"}},
+{"lat":24.884581,"lon":78.4014,"tags":{"railway":"level_crossing"}},
+{"lat":24.884583,"lon":78.401344,"tags":{"railway":"level_crossing"}},
+{"lat":24.922762,"lon":78.410421,"tags":{"railway":"level_crossing"}},
+{"lat":24.922778,"lon":78.410376,"tags":{"railway":"level_crossing"}},
+{"lat":24.922809,"lon":78.410308,"tags":{"railway":"level_crossing"}},
+{"lat":24.950937,"lon":78.422703,"tags":{"railway":"level_crossing"}},
+{"lat":24.950951,"lon":78.422664,"tags":{"railway":"level_crossing"}},
+{"lat":24.951,"lon":78.422508,"tags":{"railway":"level_crossing"}}
+]

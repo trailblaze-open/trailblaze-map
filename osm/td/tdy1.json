@@ -1,0 +1,12 @@
+[
+{"lat":15.695002,"lon":76.206808,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":15.695515,"lon":76.206677,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":15.695859,"lon":76.206589,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":15.696148,"lon":76.206516,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":15.728651,"lon":76.019026,"tags":{"traffic_calming":"bump"}},
+{"lat":15.736853,"lon":76.052298,"tags":{"traffic_calming":"bump"}},
+{"lat":15.737008,"lon":76.051455,"tags":{"traffic_calming":"bump"}},
+{"lat":15.739466,"lon":76.124887,"tags":{"ford":"yes"}},
+{"lat":15.819319,"lon":76.174826,"tags":{"barrier":"toll_booth","name":"Vanageri Toll Plaza"}},
+{"lat":15.81935,"lon":76.175052,"tags":{"barrier":"toll_booth","name":"Vanageri Toll Plaza"}}
+]

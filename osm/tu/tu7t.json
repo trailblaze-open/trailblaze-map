@@ -1,0 +1,12 @@
+[
+{"lat":24.955579,"lon":84.005441,"tags":{"railway":"level_crossing"}},
+{"lat":24.955628,"lon":84.005438,"tags":{"railway":"level_crossing"}},
+{"lat":24.955662,"lon":84.005437,"tags":{"railway":"level_crossing"}},
+{"lat":24.957116,"lon":83.954948,"tags":{"barrier":"toll_booth","name":"Sasaram"}},
+{"lat":24.957196,"lon":83.955007,"tags":{"barrier":"toll_booth","name":"Sasaram"}},
+{"lat":24.960537,"lon":83.982835,"tags":{"railway":"level_crossing"}},
+{"lat":24.960563,"lon":83.982852,"tags":{"railway":"level_crossing"}},
+{"lat":24.960608,"lon":83.98288,"tags":{"railway":"level_crossing"}},
+{"lat":24.960703,"lon":83.982937,"tags":{"railway":"level_crossing"}},
+{"lat":24.960746,"lon":83.982965,"tags":{"railway":"level_crossing"}}
+]

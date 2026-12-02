@@ -1,0 +1,16 @@
+[
+{"lat":17.588994,"lon":78.478382,"tags":{"railway":"level_crossing"}},
+{"lat":17.589021,"lon":78.478424,"tags":{"railway":"level_crossing"}},
+{"lat":17.594545,"lon":78.407788,"tags":{"barrier":"toll_booth"}},
+{"lat":17.594754,"lon":78.407797,"tags":{"barrier":"toll_booth"}},
+{"lat":17.597856,"lon":78.49086,"tags":{"barrier":"toll_booth"}},
+{"lat":17.597975,"lon":78.490979,"tags":{"barrier":"toll_booth"}},
+{"lat":17.599086,"lon":78.491893,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":17.599212,"lon":78.491214,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":17.599878,"lon":78.490501,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":17.611752,"lon":78.467667,"tags":{"railway":"level_crossing"}},
+{"lat":17.611764,"lon":78.467712,"tags":{"railway":"level_crossing"}},
+{"lat":17.615743,"lon":78.59872,"tags":{"ford":"yes"}},
+{"lat":17.674458,"lon":78.4711,"tags":{"railway":"level_crossing"}},
+{"lat":17.709505,"lon":78.458356,"tags":{"railway":"level_crossing"}}
+]

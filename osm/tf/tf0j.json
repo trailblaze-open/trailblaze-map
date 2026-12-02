@@ -1,0 +1,19 @@
+[
+{"lat":12.221793,"lon":79.087296,"tags":{"railway":"level_crossing"}},
+{"lat":12.225284,"lon":79.085435,"tags":{"railway":"level_crossing"}},
+{"lat":12.226761,"lon":79.084627,"tags":{"railway":"level_crossing"}},
+{"lat":12.239508,"lon":78.992044,"tags":{"ford":"yes"}},
+{"lat":12.24804,"lon":79.076839,"tags":{"railway":"level_crossing"}},
+{"lat":12.255559,"lon":79.076702,"tags":{"railway":"level_crossing"}},
+{"lat":12.267392,"lon":79.076516,"tags":{"railway":"level_crossing"}},
+{"lat":12.278128,"lon":78.861963,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.279265,"lon":79.076315,"tags":{"railway":"level_crossing"}},
+{"lat":12.28265,"lon":79.07627,"tags":{"railway":"level_crossing"}},
+{"lat":12.283043,"lon":78.845743,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.283198,"lon":79.076249,"tags":{"railway":"level_crossing"}},
+{"lat":12.283508,"lon":79.076244,"tags":{"railway":"level_crossing"}},
+{"lat":12.283918,"lon":78.843056,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.284061,"lon":78.842567,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.288251,"lon":78.828471,"tags":{"barrier":"toll_booth","name":"Kariyamangalam Toll Plaza"}},
+{"lat":12.302738,"lon":79.071623,"tags":{"ford":"yes"}}
+]

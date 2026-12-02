@@ -1,0 +1,11 @@
+[
+{"lat":14.689188,"lon":79.990851,"tags":{"railway":"level_crossing"}},
+{"lat":14.689244,"lon":79.990939,"tags":{"railway":"level_crossing"}},
+{"lat":14.693778,"lon":79.978865,"tags":{"barrier":"toll_booth","name":"Sonampetty"}},
+{"lat":14.693854,"lon":79.979103,"tags":{"barrier":"toll_booth","name":"Sonampetty"}},
+{"lat":14.693917,"lon":79.990419,"tags":{"railway":"level_crossing"}},
+{"lat":14.693921,"lon":79.990518,"tags":{"railway":"level_crossing"}},
+{"lat":14.704621,"lon":79.823638,"tags":{"ford":"yes"}},
+{"lat":14.75989,"lon":79.984525,"tags":{"railway":"level_crossing"}},
+{"lat":14.759894,"lon":79.984589,"tags":{"railway":"level_crossing"}}
+]

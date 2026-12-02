@@ -1,0 +1,10 @@
+[
+{"lat":28.700448,"lon":76.587229,"tags":{"highway":"track","smoothness":"very_horrible"}},
+{"lat":28.714821,"lon":76.638949,"tags":{"railway":"level_crossing"}},
+{"lat":28.77744,"lon":76.621308,"tags":{"barrier":"toll_booth","name":"Dighal"}},
+{"lat":28.77746,"lon":76.62143,"tags":{"barrier":"toll_booth","name":"Dighal"}},
+{"lat":28.82508,"lon":76.347212,"tags":{"barrier":"toll_booth"}},
+{"lat":28.825435,"lon":76.348789,"tags":{"barrier":"toll_booth"}},
+{"lat":28.827801,"lon":76.349005,"tags":{"barrier":"toll_booth"}},
+{"lat":28.82789,"lon":76.347532,"tags":{"barrier":"toll_booth"}}
+]

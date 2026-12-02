@@ -1,0 +1,7 @@
+[
+{"lat":20.792455,"lon":79.408515,"tags":{"ford":"yes"}},
+{"lat":20.803773,"lon":79.423741,"tags":{"railway":"level_crossing"}},
+{"lat":20.834689,"lon":79.344193,"tags":{"railway":"level_crossing"}},
+{"lat":20.852201,"lon":79.44846,"tags":{"highway":"track","smoothness":"very_bad"}},
+{"lat":20.856324,"lon":79.332529,"tags":{"railway":"level_crossing"}}
+]

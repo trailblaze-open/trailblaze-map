@@ -1,0 +1,15 @@
+[
+{"lat":12.129681,"lon":79.139718,"tags":{"railway":"level_crossing"}},
+{"lat":12.167249,"lon":79.123906,"tags":{"railway":"level_crossing"}},
+{"lat":12.247004,"lon":79.236822,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.248213,"lon":79.233057,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.248439,"lon":79.232873,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.248802,"lon":79.211917,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.257134,"lon":79.22887,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.257404,"lon":79.22854,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.257577,"lon":79.228299,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.258272,"lon":79.224748,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.258322,"lon":79.225328,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.296206,"lon":79.3926,"tags":{"ford":"yes"}},
+{"lat":12.301106,"lon":79.389647,"tags":{"ford":"yes"}}
+]

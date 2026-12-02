@@ -1,0 +1,17 @@
+[
+{"lat":23.398024,"lon":85.321321,"tags":{"highway":"residential","smoothness":"very_bad","name":"Hatma Talab Road"}},
+{"lat":23.399595,"lon":85.321265,"tags":{"highway":"residential","smoothness":"very_bad"}},
+{"lat":23.40293,"lon":85.317858,"tags":{"traffic_calming":"bump"}},
+{"lat":23.402946,"lon":85.317764,"tags":{"traffic_calming":"bump"}},
+{"lat":23.402975,"lon":85.317839,"tags":{"traffic_calming":"bump"}},
+{"lat":23.405352,"lon":85.318613,"tags":{"traffic_calming":"bump"}},
+{"lat":23.405358,"lon":85.31854,"tags":{"traffic_calming":"bump"}},
+{"lat":23.406239,"lon":85.413706,"tags":{"ford":"yes"}},
+{"lat":23.42151,"lon":85.283242,"tags":{"ford":"yes"}},
+{"lat":23.424059,"lon":85.292307,"tags":{"ford":"yes"}},
+{"lat":23.426365,"lon":85.385811,"tags":{"ford":"yes"}},
+{"lat":23.462724,"lon":85.267012,"tags":{"highway":"residential","smoothness":"very_bad"}},
+{"lat":23.470417,"lon":85.262569,"tags":{"ford":"yes"}},
+{"lat":23.491839,"lon":85.399429,"tags":{"railway":"level_crossing"}},
+{"lat":23.548561,"lon":85.288927,"tags":{"ford":"yes"}}
+]

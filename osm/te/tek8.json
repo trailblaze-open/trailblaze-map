@@ -1,0 +1,11 @@
+[
+{"lat":18.295819,"lon":74.162756,"tags":{"railway":"level_crossing"}},
+{"lat":18.320716,"lon":74.147846,"tags":{"railway":"level_crossing"}},
+{"lat":18.320753,"lon":74.147765,"tags":{"railway":"level_crossing"}},
+{"lat":18.327438,"lon":73.852143,"tags":{"barrier":"toll_booth","name":"Shivapur Toll Plaza"}},
+{"lat":18.33141,"lon":73.852401,"tags":{"barrier":"toll_booth","name":"Shivapur Toll Plaza"}},
+{"lat":18.364867,"lon":74.144066,"tags":{"railway":"level_crossing"}},
+{"lat":18.403221,"lon":74.175546,"tags":{"railway":"level_crossing"}},
+{"lat":18.414796,"lon":73.833658,"tags":{"ford":"yes"}},
+{"lat":18.451097,"lon":73.897422,"tags":{"traffic_calming":"bump"}}
+]

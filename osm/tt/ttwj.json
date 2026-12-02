@@ -1,0 +1,9 @@
+[
+{"lat":31.839229,"lon":76.180779,"tags":{"highway":"crossing","traffic_calming":"rumble_strip"}},
+{"lat":31.847949,"lon":76.193936,"tags":{"ford":"yes"}},
+{"lat":31.857917,"lon":76.124665,"tags":{"ford":"yes"}},
+{"lat":31.886821,"lon":76.071131,"tags":{"ford":"yes"}},
+{"lat":31.887011,"lon":75.995088,"tags":{"ford":"yes"}},
+{"lat":31.909918,"lon":75.951522,"tags":{"ford":"yes"}},
+{"lat":31.982533,"lon":76.213917,"tags":{"hazard":"animal_crossing"}}
+]

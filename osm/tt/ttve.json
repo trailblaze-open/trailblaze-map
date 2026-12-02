@@ -1,0 +1,11 @@
+[
+{"lat":32.941737,"lon":75.302104,"tags":{"ford":"yes"}},
+{"lat":32.951586,"lon":75.309616,"tags":{"ford":"yes"}},
+{"lat":32.981909,"lon":75.320278,"tags":{"ford":"yes"}},
+{"lat":33.003178,"lon":75.312176,"tags":{"ford":"yes"}},
+{"lat":33.011615,"lon":75.323804,"tags":{"ford":"yes"}},
+{"lat":33.046153,"lon":75.278397,"tags":{"barrier":"toll_booth","name":"Chenani Tunnel Toll Plaza"}},
+{"lat":33.046154,"lon":75.278282,"tags":{"barrier":"toll_booth"}},
+{"lat":33.046154,"lon":75.278334,"tags":{"barrier":"toll_booth"}},
+{"lat":33.046156,"lon":75.27823,"tags":{"barrier":"toll_booth","name":"Chenani Tunnel Toll Plaza"}}
+]

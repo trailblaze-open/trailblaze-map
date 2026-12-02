@@ -1,0 +1,12 @@
+[
+{"lat":19.875572,"lon":73.827511,"tags":{"railway":"level_crossing"}},
+{"lat":19.875614,"lon":73.827491,"tags":{"railway":"level_crossing"}},
+{"lat":19.896751,"lon":73.563828,"tags":{"ford":"yes"}},
+{"lat":19.897043,"lon":73.565779,"tags":{"ford":"yes"}},
+{"lat":19.924714,"lon":73.525946,"tags":{"ford":"yes"}},
+{"lat":19.924933,"lon":73.526524,"tags":{"ford":"yes"}},
+{"lat":19.933392,"lon":73.814838,"tags":{"traffic_calming":"hump"}},
+{"lat":19.96142,"lon":73.744661,"tags":{"traffic_calming":"bump"}},
+{"lat":19.97139,"lon":73.680454,"tags":{"highway":"footway","smoothness":"impassable"}},
+{"lat":19.987681,"lon":73.77632,"tags":{"highway":"path","smoothness":"impassable","name":"Murlidhar Vazare Jogging Track"}}
+]

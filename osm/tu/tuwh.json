@@ -1,0 +1,11 @@
+[
+{"lat":26.034835,"lon":87.492581,"tags":{"railway":"level_crossing"}},
+{"lat":26.116059,"lon":87.446595,"tags":{"railway":"level_crossing"}},
+{"lat":26.130044,"lon":87.425111,"tags":{"railway":"level_crossing"}},
+{"lat":26.134908,"lon":87.480354,"tags":{"ford":"yes"}},
+{"lat":26.137872,"lon":87.408747,"tags":{"railway":"level_crossing"}},
+{"lat":26.139113,"lon":87.454171,"tags":{"ford":"yes"}},
+{"lat":26.152599,"lon":87.445189,"tags":{"barrier":"toll_booth","name":"Hariabara"}},
+{"lat":26.152684,"lon":87.445265,"tags":{"barrier":"toll_booth","name":"Hariabara"}},
+{"lat":26.18169,"lon":87.33301,"tags":{"railway":"level_crossing"}}
+]

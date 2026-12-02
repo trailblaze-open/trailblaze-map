@@ -1,0 +1,10 @@
+[
+{"lat":26.875961,"lon":76.782436,"tags":{"highway":"path","smoothness":"very_horrible"}},
+{"lat":26.876027,"lon":76.786344,"tags":{"highway":"path","smoothness":"very_bad"}},
+{"lat":26.876719,"lon":76.786993,"tags":{"highway":"path","smoothness":"very_bad"}},
+{"lat":26.876933,"lon":76.786594,"tags":{"highway":"path","smoothness":"very_bad"}},
+{"lat":26.876993,"lon":76.782163,"tags":{"highway":"path","smoothness":"very_horrible"}},
+{"lat":26.88248,"lon":76.762645,"tags":{"highway":"path","smoothness":"very_horrible"}},
+{"lat":26.885566,"lon":76.791572,"tags":{"highway":"path","smoothness":"very_bad"}},
+{"lat":26.894124,"lon":76.794973,"tags":{"highway":"track","smoothness":"very_bad"}}
+]

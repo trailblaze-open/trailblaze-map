@@ -1,0 +1,17 @@
+[
+{"lat":15.47454,"lon":77.915117,"tags":{"railway":"level_crossing"}},
+{"lat":15.486424,"lon":77.901196,"tags":{"barrier":"toll_booth","name":"Amakathadu"}},
+{"lat":15.486452,"lon":77.90106,"tags":{"barrier":"toll_booth","name":"Amakathadu"}},
+{"lat":15.490347,"lon":77.919919,"tags":{"railway":"level_crossing"}},
+{"lat":15.517206,"lon":77.924072,"tags":{"railway":"level_crossing"}},
+{"lat":15.541388,"lon":77.926185,"tags":{"railway":"level_crossing"}},
+{"lat":15.542567,"lon":77.844796,"tags":{"ford":"yes"}},
+{"lat":15.563726,"lon":77.936048,"tags":{"railway":"level_crossing"}},
+{"lat":15.584643,"lon":77.944483,"tags":{"railway":"level_crossing"}},
+{"lat":15.591817,"lon":77.947378,"tags":{"railway":"level_crossing"}},
+{"lat":15.59184,"lon":77.947387,"tags":{"railway":"level_crossing"}},
+{"lat":15.601073,"lon":77.951135,"tags":{"railway":"level_crossing"}},
+{"lat":15.617107,"lon":77.957028,"tags":{"railway":"level_crossing"}},
+{"lat":15.62252,"lon":77.957981,"tags":{"railway":"level_crossing"}},
+{"lat":15.628376,"lon":77.834871,"tags":{"ford":"yes"}}
+]

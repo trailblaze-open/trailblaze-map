@@ -1,0 +1,14 @@
+[
+{"lat":28.740675,"lon":78.397702,"tags":{"ford":"yes"}},
+{"lat":28.766559,"lon":78.111444,"tags":{"barrier":"toll_booth"}},
+{"lat":28.767233,"lon":78.110037,"tags":{"barrier":"toll_booth"}},
+{"lat":28.767793,"lon":78.108212,"tags":{"barrier":"toll_booth","name":"Brijghat"}},
+{"lat":28.767906,"lon":78.108244,"tags":{"barrier":"toll_booth","name":"Brijghat"}},
+{"lat":28.770315,"lon":78.10464,"tags":{"railway":"level_crossing"}},
+{"lat":28.770364,"lon":78.104661,"tags":{"railway":"level_crossing"}},
+{"lat":28.777062,"lon":78.086308,"tags":{"railway":"level_crossing"}},
+{"lat":28.777124,"lon":78.086302,"tags":{"railway":"level_crossing"}},
+{"lat":28.822554,"lon":78.20838,"tags":{"railway":"level_crossing"}},
+{"lat":28.822699,"lon":78.208333,"tags":{"railway":"level_crossing"}},
+{"lat":28.825433,"lon":78.238509,"tags":{"railway":"level_crossing"}}
+]

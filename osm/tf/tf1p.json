@@ -1,0 +1,13 @@
+[
+{"lat":12.615343,"lon":80.167708,"tags":{"barrier":"toll_booth"}},
+{"lat":12.61538,"lon":80.169895,"tags":{"barrier":"toll_booth","name":"ECR Toll Plaza, Poonjeri"}},
+{"lat":12.615413,"lon":80.169801,"tags":{"barrier":"toll_booth","name":"ECR Toll Plaza, Poonjeri"}},
+{"lat":12.61944,"lon":80.184037,"tags":{"barrier":"toll_booth"}},
+{"lat":12.61974,"lon":80.195345,"tags":{"traffic_calming":"bump"}},
+{"lat":12.619793,"lon":80.197388,"tags":{"traffic_calming":"hump"}},
+{"lat":12.619803,"lon":80.19503,"tags":{"traffic_calming":"bump"}},
+{"lat":12.620742,"lon":80.18739,"tags":{"traffic_calming":"bump"}},
+{"lat":12.621194,"lon":80.188644,"tags":{"traffic_calming":"bump"}},
+{"lat":12.62121,"lon":80.188259,"tags":{"traffic_calming":"bump"}},
+{"lat":12.628613,"lon":80.194904,"tags":{"traffic_calming":"chicane"}}
+]

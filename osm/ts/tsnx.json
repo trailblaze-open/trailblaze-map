@@ -1,0 +1,10 @@
+[
+{"lat":23.733188,"lon":76.7446,"tags":{"railway":"level_crossing"}},
+{"lat":23.744048,"lon":76.752345,"tags":{"railway":"level_crossing"}},
+{"lat":23.783863,"lon":76.789767,"tags":{"railway":"level_crossing"}},
+{"lat":23.804271,"lon":76.809172,"tags":{"railway":"level_crossing"}},
+{"lat":23.853518,"lon":76.843248,"tags":{"railway":"level_crossing"}},
+{"lat":23.879675,"lon":76.909785,"tags":{"barrier":"toll_booth"}},
+{"lat":23.879809,"lon":76.909895,"tags":{"barrier":"toll_booth"}},
+{"lat":23.894457,"lon":76.883408,"tags":{"railway":"level_crossing"}}
+]

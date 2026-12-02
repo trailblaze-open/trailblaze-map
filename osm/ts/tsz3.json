@@ -1,0 +1,18 @@
+[
+{"lat":26.932456,"lon":77.933603,"tags":{"barrier":"toll_booth","name":"Jajau (Old Baretha)"}},
+{"lat":26.93248,"lon":77.933477,"tags":{"barrier":"toll_booth","name":"Jajau (Old Baretha)"}},
+{"lat":26.937823,"lon":77.937375,"tags":{"railway":"level_crossing"}},
+{"lat":26.93783,"lon":77.93733,"tags":{"railway":"level_crossing"}},
+{"lat":26.93784,"lon":77.937279,"tags":{"railway":"level_crossing"}},
+{"lat":26.937861,"lon":77.937181,"tags":{"railway":"level_crossing"}},
+{"lat":26.937874,"lon":77.937122,"tags":{"railway":"level_crossing"}},
+{"lat":27.040647,"lon":78.01568,"tags":{"railway":"level_crossing"}},
+{"lat":27.045144,"lon":77.958252,"tags":{"railway":"level_crossing"}},
+{"lat":27.045146,"lon":77.958201,"tags":{"railway":"level_crossing"}},
+{"lat":27.045202,"lon":77.957803,"tags":{"railway":"level_crossing"}},
+{"lat":27.064018,"lon":77.96555,"tags":{"railway":"level_crossing"}},
+{"lat":27.06402,"lon":77.9655,"tags":{"railway":"level_crossing"}},
+{"lat":27.064022,"lon":77.965449,"tags":{"railway":"level_crossing"}},
+{"lat":27.064047,"lon":77.965332,"tags":{"railway":"level_crossing"}},
+{"lat":27.068007,"lon":77.926251,"tags":{"ford":"yes"}}
+]

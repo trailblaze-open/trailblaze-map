@@ -1,0 +1,22 @@
+[
+{"lat":21.640608,"lon":73.35458,"tags":{"railway":"level_crossing"}},
+{"lat":21.670613,"lon":73.307341,"tags":{"railway":"level_crossing"}},
+{"lat":21.673587,"lon":73.303641,"tags":{"railway":"level_crossing"}},
+{"lat":21.680141,"lon":73.293978,"tags":{"railway":"level_crossing"}},
+{"lat":21.680202,"lon":73.286699,"tags":{"railway":"level_crossing"}},
+{"lat":21.681745,"lon":73.275236,"tags":{"railway":"level_crossing"}},
+{"lat":21.683053,"lon":73.239308,"tags":{"railway":"level_crossing"}},
+{"lat":21.714558,"lon":73.14618,"tags":{"railway":"level_crossing"}},
+{"lat":21.723055,"lon":73.154614,"tags":{"railway":"level_crossing"}},
+{"lat":21.724029,"lon":73.149859,"tags":{"railway":"level_crossing"}},
+{"lat":21.727754,"lon":73.240044,"tags":{"ford":"yes"}},
+{"lat":21.734336,"lon":73.245959,"tags":{"ford":"yes"}},
+{"lat":21.77102,"lon":73.223977,"tags":{"railway":"level_crossing"}},
+{"lat":21.77319,"lon":73.125032,"tags":{"highway":"track","smoothness":"horrible","name":"Patiya Road"}},
+{"lat":21.784677,"lon":73.257334,"tags":{"railway":"level_crossing"}},
+{"lat":21.785382,"lon":73.265,"tags":{"railway":"level_crossing"}},
+{"lat":21.785388,"lon":73.267683,"tags":{"railway":"level_crossing"}},
+{"lat":21.785633,"lon":73.269547,"tags":{"railway":"level_crossing"}},
+{"lat":21.792785,"lon":73.299371,"tags":{"railway":"level_crossing"}},
+{"lat":21.794653,"lon":73.18933,"tags":{"ford":"yes"}}
+]

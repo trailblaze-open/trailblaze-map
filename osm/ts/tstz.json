@@ -1,0 +1,12 @@
+[
+{"lat":26.561149,"lon":75.914549,"tags":{"railway":"level_crossing"}},
+{"lat":26.589782,"lon":75.911144,"tags":{"railway":"level_crossing"}},
+{"lat":26.596137,"lon":75.909648,"tags":{"railway":"level_crossing"}},
+{"lat":26.666113,"lon":75.894499,"tags":{"railway":"level_crossing"}},
+{"lat":26.677881,"lon":75.666369,"tags":{"barrier":"toll_booth"}},
+{"lat":26.685825,"lon":75.892497,"tags":{"railway":"level_crossing"}},
+{"lat":26.688191,"lon":75.904631,"tags":{"barrier":"toll_booth","name":"Barkheda (Chandlai)"}},
+{"lat":26.688259,"lon":75.904779,"tags":{"barrier":"toll_booth","name":"Barkheda (Chandlai)"}},
+{"lat":26.699903,"lon":75.888612,"tags":{"railway":"level_crossing"}},
+{"lat":26.714269,"lon":75.882624,"tags":{"railway":"level_crossing"}}
+]

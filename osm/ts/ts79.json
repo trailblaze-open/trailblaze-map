@@ -1,0 +1,16 @@
+[
+{"lat":24.162572,"lon":72.427833,"tags":{"railway":"level_crossing"}},
+{"lat":24.167115,"lon":72.426259,"tags":{"railway":"level_crossing"}},
+{"lat":24.18213,"lon":72.701285,"tags":{"ford":"yes"}},
+{"lat":24.201869,"lon":72.709066,"tags":{"ford":"yes"}},
+{"lat":24.233403,"lon":72.610973,"tags":{"ford":"yes"}},
+{"lat":24.235119,"lon":72.607464,"tags":{"ford":"yes"}},
+{"lat":24.236881,"lon":72.605053,"tags":{"ford":"yes"}},
+{"lat":24.24132,"lon":72.462783,"tags":{"barrier":"toll_booth","name":"Khemana"}},
+{"lat":24.24138,"lon":72.462684,"tags":{"barrier":"toll_booth","name":"Khemana"}},
+{"lat":24.25021,"lon":72.731834,"tags":{"ford":"yes"}},
+{"lat":24.250996,"lon":72.734827,"tags":{"ford":"yes"}},
+{"lat":24.251132,"lon":72.571844,"tags":{"ford":"yes"}},
+{"lat":24.253678,"lon":72.708227,"tags":{"ford":"yes"}},
+{"lat":24.25776,"lon":72.674205,"tags":{"ford":"yes"}}
+]

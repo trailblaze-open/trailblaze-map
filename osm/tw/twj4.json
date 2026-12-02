@@ -1,0 +1,18 @@
+[
+{"lat":34.101929,"lon":74.647705,"tags":{"highway":"cycleway","smoothness":"horrible","name":"Kawoosa Bund Path"}},
+{"lat":34.102813,"lon":74.641679,"tags":{"ford":"yes"}},
+{"lat":34.103479,"lon":74.626695,"tags":{"railway":"level_crossing"}},
+{"lat":34.124531,"lon":74.838809,"tags":{"traffic_calming":"bump"}},
+{"lat":34.125077,"lon":74.838601,"tags":{"traffic_calming":"hump"}},
+{"lat":34.145572,"lon":74.570506,"tags":{"railway":"level_crossing"}},
+{"lat":34.152951,"lon":74.56777,"tags":{"railway":"level_crossing"}},
+{"lat":34.162632,"lon":74.564173,"tags":{"railway":"level_crossing"}},
+{"lat":34.162645,"lon":74.564233,"tags":{"railway":"level_crossing"}},
+{"lat":34.162659,"lon":74.564287,"tags":{"railway":"level_crossing"}},
+{"lat":34.170545,"lon":74.561342,"tags":{"railway":"level_crossing"}},
+{"lat":34.17265,"lon":74.806655,"tags":{"traffic_calming":"hump"}},
+{"lat":34.174304,"lon":74.806723,"tags":{"traffic_calming":"hump"}},
+{"lat":34.216175,"lon":74.816411,"tags":{"ford":"yes"}},
+{"lat":34.218382,"lon":74.819935,"tags":{"ford":"yes"}},
+{"lat":34.277286,"lon":74.672292,"tags":{"highway":"track","smoothness":"very_bad","name":"Shawein Wath"}}
+]

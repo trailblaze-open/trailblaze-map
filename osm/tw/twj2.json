@@ -1,0 +1,15 @@
+[
+{"lat":33.874193,"lon":75.043046,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874224,"lon":75.043079,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874251,"lon":75.043114,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874288,"lon":75.043157,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874318,"lon":75.043198,"tags":{"barrier":"toll_booth","name":"Kachkoot"}},
+{"lat":33.874357,"lon":75.043249,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874397,"lon":75.043281,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874426,"lon":75.043311,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874463,"lon":75.043364,"tags":{"barrier":"toll_booth","name":"Kachkoot"}},
+{"lat":33.874497,"lon":75.043407,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874519,"lon":75.043446,"tags":{"barrier":"toll_booth"}},
+{"lat":33.874542,"lon":75.043474,"tags":{"barrier":"toll_booth"}},
+{"lat":33.923694,"lon":75.121508,"tags":{"ford":"yes"}}
+]

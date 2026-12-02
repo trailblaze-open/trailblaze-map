@@ -1,0 +1,9 @@
+[
+{"lat":15.488762,"lon":74.969822,"tags":{"barrier":"toll_booth"}},
+{"lat":15.491699,"lon":75.192973,"tags":{"ford":"yes"}},
+{"lat":15.493006,"lon":74.969081,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":15.494268,"lon":75.206324,"tags":{"ford":"yes"}},
+{"lat":15.518689,"lon":74.975942,"tags":{"highway":"track","smoothness":"very_bad"}},
+{"lat":15.565104,"lon":75.12117,"tags":{"ford":"yes"}},
+{"lat":15.568175,"lon":75.128467,"tags":{"ford":"yes"}}
+]

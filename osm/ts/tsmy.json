@@ -1,0 +1,13 @@
+[
+{"lat":24.971196,"lon":75.834032,"tags":{"ford":"yes"}},
+{"lat":24.971342,"lon":75.834996,"tags":{"ford":"yes"}},
+{"lat":24.971557,"lon":75.835581,"tags":{"ford":"yes"}},
+{"lat":24.987022,"lon":75.933162,"tags":{"railway":"level_crossing"}},
+{"lat":24.987023,"lon":75.933097,"tags":{"railway":"level_crossing"}},
+{"lat":25.011246,"lon":75.860214,"tags":{"ford":"yes"}},
+{"lat":25.027096,"lon":75.911226,"tags":{"railway":"level_crossing"}},
+{"lat":25.027133,"lon":75.91132,"tags":{"railway":"level_crossing"}},
+{"lat":25.07257,"lon":75.598378,"tags":{"barrier":"toll_booth","name":"Dhaneshwar"}},
+{"lat":25.072768,"lon":75.598503,"tags":{"barrier":"toll_booth","name":"Dhaneshwar"}},
+{"lat":25.122414,"lon":75.885884,"tags":{"railway":"level_crossing"}}
+]

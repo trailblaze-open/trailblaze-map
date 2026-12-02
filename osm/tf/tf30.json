@@ -1,0 +1,15 @@
+[
+{"lat":12.667114,"lon":80.169321,"tags":{"ford":"yes"}},
+{"lat":12.720046,"lon":80.18303,"tags":{"traffic_calming":"hump"}},
+{"lat":12.720244,"lon":80.184463,"tags":{"traffic_calming":"bump"}},
+{"lat":12.720488,"lon":80.185869,"tags":{"traffic_calming":"hump"}},
+{"lat":12.782155,"lon":80.229718,"tags":{"traffic_calming":"hump"}},
+{"lat":12.782342,"lon":80.228037,"tags":{"traffic_calming":"hump"}},
+{"lat":12.784146,"lon":80.244717,"tags":{"barrier":"toll_booth","name":"ECR Toll Plaze, Kovalam"}},
+{"lat":12.785045,"lon":80.217102,"tags":{"traffic_calming":"bump"}},
+{"lat":12.785349,"lon":80.217125,"tags":{"traffic_calming":"bump"}},
+{"lat":12.817816,"lon":80.160355,"tags":{"traffic_calming":"hump"}},
+{"lat":12.817856,"lon":80.16019,"tags":{"traffic_calming":"hump"}},
+{"lat":12.81822,"lon":80.160458,"tags":{"traffic_calming":"hump"}},
+{"lat":12.827709,"lon":80.165144,"tags":{"traffic_calming":"hump"}}
+]

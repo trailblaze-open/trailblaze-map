@@ -1,0 +1,9 @@
+[
+{"lat":27.810924,"lon":77.724029,"tags":{"highway":"speed_camera","maxspeed":"100"}},
+{"lat":27.8748,"lon":78.014537,"tags":{"ford":"yes"}},
+{"lat":27.932944,"lon":78.033292,"tags":{"ford":"yes"}},
+{"lat":27.939411,"lon":78.039519,"tags":{"ford":"yes"}},
+{"lat":27.941767,"lon":78.039221,"tags":{"railway":"level_crossing"}},
+{"lat":27.941863,"lon":78.039369,"tags":{"railway":"level_crossing"}},
+{"lat":27.941886,"lon":78.039408,"tags":{"railway":"level_crossing"}}
+]

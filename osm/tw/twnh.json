@@ -1,0 +1,5 @@
+[
+{"lat":34.45354,"lon":76.070529,"tags":{"ford":"yes"}},
+{"lat":34.607015,"lon":76.086835,"tags":{"highway":"track","smoothness":"very_bad"}},
+{"lat":34.608428,"lon":76.08963,"tags":{"highway":"track","smoothness":"very_horrible"}}
+]

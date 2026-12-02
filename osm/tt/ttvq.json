@@ -1,0 +1,14 @@
+[
+{"lat":33.477509,"lon":75.184281,"tags":{"barrier":"toll_booth"}},
+{"lat":33.477513,"lon":75.184241,"tags":{"barrier":"toll_booth"}},
+{"lat":33.477523,"lon":75.184191,"tags":{"barrier":"toll_booth"}},
+{"lat":33.47753,"lon":75.184148,"tags":{"barrier":"toll_booth"}},
+{"lat":33.477539,"lon":75.184103,"tags":{"barrier":"toll_booth"}},
+{"lat":33.477545,"lon":75.184058,"tags":{"barrier":"toll_booth"}},
+{"lat":33.477554,"lon":75.184003,"tags":{"barrier":"toll_booth"}},
+{"lat":33.514639,"lon":74.981402,"tags":{"ford":"yes"}},
+{"lat":33.522097,"lon":75.218377,"tags":{"hazard":"slippery_road","name":"Eastern tube"}},
+{"lat":33.529297,"lon":75.220864,"tags":{"hazard":"avalanche"}},
+{"lat":33.539883,"lon":74.967007,"tags":{"ford":"yes"}},
+{"lat":33.567819,"lon":75.185911,"tags":{"barrier":"toll_booth"}}
+]

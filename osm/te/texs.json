@@ -1,0 +1,17 @@
+[
+{"lat":20.391118,"lon":78.103568,"tags":{"railway":"level_crossing"}},
+{"lat":20.391726,"lon":78.099799,"tags":{"railway":"level_crossing"}},
+{"lat":20.391741,"lon":78.099716,"tags":{"railway":"level_crossing"}},
+{"lat":20.392333,"lon":78.095603,"tags":{"railway":"level_crossing"}},
+{"lat":20.39246,"lon":78.094716,"tags":{"railway":"level_crossing"}},
+{"lat":20.392796,"lon":78.088926,"tags":{"railway":"level_crossing"}},
+{"lat":20.392854,"lon":78.091857,"tags":{"railway":"level_crossing"}},
+{"lat":20.40654,"lon":78.082708,"tags":{"ford":"yes"}},
+{"lat":20.44298,"lon":78.054954,"tags":{"ford":"yes"}},
+{"lat":20.449176,"lon":78.370518,"tags":{"barrier":"toll_booth"}},
+{"lat":20.450001,"lon":78.058662,"tags":{"ford":"yes"}},
+{"lat":20.471328,"lon":78.107024,"tags":{"ford":"yes"}},
+{"lat":20.476217,"lon":78.059275,"tags":{"ford":"yes"}},
+{"lat":20.5501,"lon":78.391783,"tags":{"barrier":"toll_booth"}},
+{"lat":20.550167,"lon":78.391635,"tags":{"barrier":"toll_booth"}}
+]

@@ -1,0 +1,17 @@
+[
+{"lat":17.930922,"lon":80.113638,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":17.950651,"lon":80.098015,"tags":{"ford":"yes"}},
+{"lat":17.955893,"lon":80.112838,"tags":{"highway":"unclassified","smoothness":"very_horrible"}},
+{"lat":17.969462,"lon":80.12592,"tags":{"ford":"yes"}},
+{"lat":17.969958,"lon":80.084835,"tags":{"ford":"yes"}},
+{"lat":17.974437,"lon":80.131977,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":18.048769,"lon":79.983138,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":18.063934,"lon":79.977135,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":18.064108,"lon":79.977433,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":18.072257,"lon":80.086593,"tags":{"highway":"track","smoothness":"very_horrible"}},
+{"lat":18.081095,"lon":80.085343,"tags":{"highway":"track","ford":"yes","smoothness":"very_horrible"}},
+{"lat":18.08945,"lon":80.086215,"tags":{"highway":"track","smoothness":"very_horrible"}},
+{"lat":18.091654,"lon":79.987462,"tags":{"highway":"unclassified","smoothness":"horrible"}},
+{"lat":18.099717,"lon":80.012914,"tags":{"highway":"track","smoothness":"very_horrible"}},
+{"lat":18.103837,"lon":80.031157,"tags":{"highway":"track","smoothness":"very_horrible"}}
+]

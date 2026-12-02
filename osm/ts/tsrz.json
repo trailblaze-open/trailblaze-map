@@ -1,0 +1,11 @@
+[
+{"lat":25.216911,"lon":78.464584,"tags":{"barrier":"toll_booth","name":"Babina"}},
+{"lat":25.216937,"lon":78.464438,"tags":{"barrier":"toll_booth","name":"Babina"}},
+{"lat":25.236034,"lon":78.449497,"tags":{"railway":"level_crossing"}},
+{"lat":25.236064,"lon":78.449467,"tags":{"railway":"level_crossing"}},
+{"lat":25.23615,"lon":78.449371,"tags":{"railway":"level_crossing"}},
+{"lat":25.249423,"lon":78.462193,"tags":{"railway":"level_crossing"}},
+{"lat":25.249442,"lon":78.462149,"tags":{"railway":"level_crossing"}},
+{"lat":25.249476,"lon":78.462068,"tags":{"railway":"level_crossing"}},
+{"lat":25.249491,"lon":78.462031,"tags":{"railway":"level_crossing"}}
+]
