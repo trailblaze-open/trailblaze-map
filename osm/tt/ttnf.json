@@ -492,6 +492,7 @@
 {"lat":28.570601,"lon":77.168159,"tags":{"traffic_calming":"bump"}},
 {"lat":28.570791,"lon":77.233358,"tags":{"traffic_calming":"bump"}},
 {"lat":28.571059,"lon":77.290501,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":28.571205,"lon":77.181818,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.571416,"lon":77.214539,"tags":{"traffic_calming":"bump"}},
 {"lat":28.57153,"lon":77.290104,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.571947,"lon":77.215699,"tags":{"traffic_calming":"bump"}},

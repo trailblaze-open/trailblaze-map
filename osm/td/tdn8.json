@@ -1,5 +1,5 @@
 [
-{"lat":11.250603,"lon":76.913439,"tags":{"highway":"unclassified","smoothness":"very_bad"}},
+{"lat":11.250603,"lon":76.913439,"tags":{"highway":"track","smoothness":"very_bad"}},
 {"lat":11.255469,"lon":76.886092,"tags":{"traffic_calming":"bump"}},
 {"lat":11.256134,"lon":76.885921,"tags":{"traffic_calming":"bump"}},
 {"lat":11.257328,"lon":76.886506,"tags":{"traffic_calming":"bump"}},
