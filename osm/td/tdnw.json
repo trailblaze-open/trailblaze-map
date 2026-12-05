@@ -30,8 +30,6 @@
 {"lat":12.422822,"lon":76.707682,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":12.423008,"lon":76.70789,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":12.423178,"lon":76.70808,"tags":{"traffic_calming":"rumble_strip"}},
-{"lat":12.42608,"lon":76.677927,"tags":{"railway":"level_crossing"}},
-{"lat":12.426086,"lon":76.678035,"tags":{"railway":"level_crossing"}},
 {"lat":12.432227,"lon":76.717106,"tags":{"highway":"speed_camera","maxspeed":"100"}},
 {"lat":12.433363,"lon":76.67723,"tags":{"railway":"level_crossing"}},
 {"lat":12.433372,"lon":76.677179,"tags":{"railway":"level_crossing"}},
