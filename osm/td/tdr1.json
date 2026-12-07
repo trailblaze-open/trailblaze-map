@@ -573,7 +573,7 @@
 {"lat":12.922772,"lon":77.49611,"tags":{"traffic_calming":"hump"}},
 {"lat":12.923021,"lon":77.649842,"tags":{"traffic_calming":"bump"}},
 {"lat":12.92324,"lon":77.670267,"tags":{"highway":"crossing","traffic_calming":"hump"}},
-{"lat":12.923306,"lon":77.595234,"tags":{"traffic_calming":"table"}},
+{"lat":12.923305,"lon":77.59527,"tags":{"traffic_calming":"table"}},
 {"lat":12.923444,"lon":77.5854,"tags":{"traffic_calming":"bump"}},
 {"lat":12.923448,"lon":77.58486,"tags":{"traffic_calming":"bump"}},
 {"lat":12.923572,"lon":77.493973,"tags":{"railway":"level_crossing"}},
