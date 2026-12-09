@@ -33,7 +33,7 @@
 {"lat":18.684837,"lon":73.656024,"tags":{"highway":"track","smoothness":"very_bad"}},
 {"lat":18.685462,"lon":73.730588,"tags":{"railway":"level_crossing"}},
 {"lat":18.686228,"lon":73.661977,"tags":{"highway":"track","smoothness":"very_bad"}},
-{"lat":18.686943,"lon":73.661473,"tags":{"highway":"residential","smoothness":"very_bad"}},
+{"lat":18.686939,"lon":73.661263,"tags":{"highway":"residential","smoothness":"very_bad"}},
 {"lat":18.687629,"lon":73.736018,"tags":{"railway":"level_crossing"}},
 {"lat":18.687894,"lon":73.65729,"tags":{"highway":"track","smoothness":"very_bad"}},
 {"lat":18.688744,"lon":73.739472,"tags":{"railway":"level_crossing"}},
