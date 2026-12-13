@@ -7,5 +7,8 @@
 {"lat":18.221944,"lon":75.703287,"tags":{"railway":"level_crossing"}},
 {"lat":18.246596,"lon":75.916982,"tags":{"ford":"yes"}},
 {"lat":18.254456,"lon":75.869983,"tags":{"ford":"yes"}},
+{"lat":18.257102,"lon":75.620072,"tags":{"ford":"yes"}},
+{"lat":18.258405,"lon":75.619069,"tags":{"ford":"yes"}},
+{"lat":18.26411,"lon":75.61094,"tags":{"ford":"yes"}},
 {"lat":18.275546,"lon":75.76629,"tags":{"barrier":"toll_booth"}}
 ]

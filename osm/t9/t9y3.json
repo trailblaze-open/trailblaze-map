@@ -20,7 +20,6 @@
 {"lat":10.042664,"lon":76.518062,"tags":{"ford":"yes"}},
 {"lat":10.043,"lon":76.536344,"tags":{"highway":"speed_camera","maxspeed":"80"}},
 {"lat":10.043306,"lon":76.536054,"tags":{"highway":"speed_camera","maxspeed":"80"}},
-{"lat":10.044472,"lon":76.509774,"tags":{"ford":"yes"}},
 {"lat":10.045029,"lon":76.533867,"tags":{"highway":"speed_camera","maxspeed":"80"}},
 {"lat":10.046205,"lon":76.314402,"tags":{"railway":"level_crossing"}},
 {"lat":10.046224,"lon":76.314353,"tags":{"railway":"level_crossing"}},

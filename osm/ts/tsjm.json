@@ -13,6 +13,8 @@
 {"lat":23.409986,"lon":75.179792,"tags":{"railway":"level_crossing"}},
 {"lat":23.416114,"lon":75.193458,"tags":{"railway":"level_crossing"}},
 {"lat":23.416203,"lon":75.193426,"tags":{"railway":"level_crossing"}},
+{"lat":23.417195,"lon":74.997022,"tags":{"barrier":"toll_booth"}},
+{"lat":23.417248,"lon":74.997083,"tags":{"barrier":"toll_booth"}},
 {"lat":23.420834,"lon":75.203879,"tags":{"railway":"level_crossing"}},
 {"lat":23.420947,"lon":75.203837,"tags":{"railway":"level_crossing"}},
 {"lat":23.425338,"lon":75.213983,"tags":{"railway":"level_crossing"}},

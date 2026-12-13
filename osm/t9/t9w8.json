@@ -19,6 +19,7 @@
 {"lat":8.49604,"lon":76.908632,"tags":{"railway":"level_crossing"}},
 {"lat":8.496342,"lon":76.925513,"tags":{"railway":"level_crossing"}},
 {"lat":8.496394,"lon":76.925499,"tags":{"railway":"level_crossing"}},
+{"lat":8.502149,"lon":76.912763,"tags":{"highway":"speed_camera","name":"Chakka bypass"}},
 {"lat":8.504765,"lon":76.910089,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":8.504933,"lon":76.909899,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":8.505349,"lon":76.909267,"tags":{"traffic_calming":"bump"}},
