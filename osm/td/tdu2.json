@@ -25,6 +25,7 @@
 {"lat":15.604359,"lon":73.820283,"tags":{"traffic_calming":"bump"}},
 {"lat":15.605176,"lon":73.790702,"tags":{"ford":"yes"}},
 {"lat":15.608161,"lon":73.823659,"tags":{"traffic_calming":"bump"}},
+{"lat":15.613793,"lon":73.818844,"tags":{"highway":"unclassified","smoothness":"very_bad"}},
 {"lat":15.613817,"lon":73.769786,"tags":{"traffic_calming":"bump"}},
 {"lat":15.61596,"lon":73.785745,"tags":{"traffic_calming":"bump"}},
 {"lat":15.615991,"lon":73.786104,"tags":{"traffic_calming":"bump"}},

@@ -3,5 +3,7 @@
 {"lat":30.153523,"lon":78.975246,"tags":{"ford":"yes"}},
 {"lat":30.204479,"lon":79.071876,"tags":{"ford":"yes"}},
 {"lat":30.205591,"lon":79.048438,"tags":{"ford":"yes"}},
+{"lat":30.210132,"lon":78.760203,"tags":{"hazard":"landslide","name":"Pauri Road"}},
+{"lat":30.210429,"lon":78.763195,"tags":{"hazard":"landslide","name":"Puriroad"}},
 {"lat":30.231456,"lon":79.002395,"tags":{"ford":"yes"}}
 ]
