@@ -69,6 +69,8 @@
 {"lat":28.467679,"lon":77.094221,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.467724,"lon":77.09457,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.467759,"lon":77.104392,"tags":{"traffic_calming":"bump"}},
+{"lat":28.467963,"lon":77.082968,"tags":{"highway":"crossing","traffic_calming":"bump"}},
+{"lat":28.468039,"lon":77.082759,"tags":{"highway":"crossing","traffic_calming":"bump"}},
 {"lat":28.46816,"lon":77.032857,"tags":{"traffic_calming":"bump"}},
 {"lat":28.468232,"lon":77.03276,"tags":{"traffic_calming":"bump"}},
 {"lat":28.468334,"lon":77.094405,"tags":{"traffic_calming":"rumble_strip"}},
@@ -88,6 +90,7 @@
 {"lat":28.475288,"lon":77.301675,"tags":{"railway":"level_crossing"}},
 {"lat":28.475292,"lon":77.301723,"tags":{"railway":"level_crossing"}},
 {"lat":28.475297,"lon":77.301771,"tags":{"railway":"level_crossing"}},
+{"lat":28.47536,"lon":77.071848,"tags":{"traffic_calming":"bump"}},
 {"lat":28.475919,"lon":77.093674,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.476244,"lon":77.093668,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.476275,"lon":77.305629,"tags":{"barrier":"toll_booth","name":"Rohad"}}
