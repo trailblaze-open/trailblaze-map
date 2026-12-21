@@ -54,6 +54,9 @@
 {"lat":25.592953,"lon":78.479539,"tags":{"railway":"level_crossing"}},
 {"lat":25.600701,"lon":78.477218,"tags":{"railway":"level_crossing"}},
 {"lat":25.600716,"lon":78.47727,"tags":{"railway":"level_crossing"}},
+{"lat":25.615846,"lon":78.470991,"tags":{"railway":"level_crossing"}},
+{"lat":25.61592,"lon":78.471102,"tags":{"railway":"level_crossing"}},
+{"lat":25.615968,"lon":78.471166,"tags":{"railway":"level_crossing"}},
 {"lat":25.616013,"lon":78.478881,"tags":{"barrier":"toll_booth"}},
 {"lat":25.61606,"lon":78.479,"tags":{"barrier":"toll_booth"}},
 {"lat":25.649571,"lon":78.451158,"tags":{"railway":"level_crossing"}}
