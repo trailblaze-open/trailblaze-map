@@ -1,5 +1,7 @@
 [
 {"lat":34.306987,"lon":74.184837,"tags":{"ford":"yes"}},
 {"lat":34.337512,"lon":74.246845,"tags":{"ford":"yes"}},
-{"lat":34.392581,"lon":74.348685,"tags":{"traffic_calming":"bump"}}
+{"lat":34.392541,"lon":74.34092,"tags":{"traffic_calming":"bump","name":"Hanjishart"}},
+{"lat":34.392567,"lon":74.341042,"tags":{"highway":"crossing","traffic_calming":"yes"}},
+{"lat":34.392581,"lon":74.348685,"tags":{"railway":"level_crossing"}}
 ]

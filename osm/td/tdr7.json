@@ -149,5 +149,10 @@
 {"lat":13.296539,"lon":77.725722,"tags":{"railway":"level_crossing"}},
 {"lat":13.300928,"lon":77.985983,"tags":{"ford":"yes"}},
 {"lat":13.307369,"lon":77.725438,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":13.322487,"lon":77.982884,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":13.322722,"lon":77.982954,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":13.322977,"lon":77.98303,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":13.323292,"lon":77.983602,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":13.323452,"lon":77.983768,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":13.326404,"lon":77.731206,"tags":{"railway":"level_crossing"}}
 ]

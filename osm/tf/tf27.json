@@ -6,6 +6,7 @@
 {"lat":13.221764,"lon":79.149474,"tags":{"highway":"speed_camera"}},
 {"lat":13.223717,"lon":79.129527,"tags":{"highway":"speed_camera"}},
 {"lat":13.223785,"lon":79.12952,"tags":{"highway":"speed_camera"}},
+{"lat":13.228139,"lon":79.104817,"tags":{"ford":"yes"}},
 {"lat":13.238723,"lon":79.11426,"tags":{"railway":"level_crossing"}},
 {"lat":13.239026,"lon":79.114581,"tags":{"railway":"level_crossing"}},
 {"lat":13.24378,"lon":79.117975,"tags":{"railway":"level_crossing"}},

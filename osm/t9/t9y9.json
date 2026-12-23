@@ -1,5 +1,4 @@
 [
-{"lat":10.021016,"lon":76.783032,"tags":{"ford":"yes"}},
 {"lat":10.023124,"lon":76.875213,"tags":{"ford":"yes"}},
 {"lat":10.023129,"lon":76.88212,"tags":{"ford":"yes"}},
 {"lat":10.023797,"lon":76.876638,"tags":{"ford":"yes"}},
@@ -8,9 +7,9 @@
 {"lat":10.027416,"lon":76.875647,"tags":{"ford":"yes"}},
 {"lat":10.028838,"lon":76.858174,"tags":{"ford":"yes"}},
 {"lat":10.029233,"lon":76.858176,"tags":{"ford":"yes"}},
-{"lat":10.030996,"lon":76.711792,"tags":{"highway":"residential","smoothness":"very_bad","maxspeed":"80","name":"Sabarimala - Kodaikkanal Road"}},
+{"lat":10.030996,"lon":76.711792,"tags":{"highway":"tertiary","smoothness":"very_bad","maxspeed":"80","name":"Sabarimala - Kodaikkanal Road"}},
 {"lat":10.031799,"lon":76.883442,"tags":{"ford":"yes"}},
-{"lat":10.032148,"lon":76.711895,"tags":{"highway":"residential","smoothness":"very_bad","maxspeed":"80","name":"Sabarimala - Kodaikkanal Road"}},
+{"lat":10.032148,"lon":76.711895,"tags":{"highway":"secondary","smoothness":"very_bad","maxspeed":"80","name":"Sabarimala - Kodaikkanal Road"}},
 {"lat":10.032878,"lon":76.879984,"tags":{"traffic_calming":"hump"}},
 {"lat":10.034271,"lon":76.852788,"tags":{"ford":"yes"}},
 {"lat":10.036924,"lon":76.877883,"tags":{"traffic_calming":"hump"}},

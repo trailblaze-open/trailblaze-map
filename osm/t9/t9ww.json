@@ -21,6 +21,7 @@
 {"lat":9.56786,"lon":76.789158,"tags":{"ford":"yes"}},
 {"lat":9.568565,"lon":76.753188,"tags":{"highway":"speed_camera","maxspeed":"80"}},
 {"lat":9.569875,"lon":76.814699,"tags":{"traffic_calming":"bump"}},
+{"lat":9.570233,"lon":76.680369,"tags":{"ford":"yes"}},
 {"lat":9.582774,"lon":76.988249,"tags":{"ford":"yes"}},
 {"lat":9.592642,"lon":76.736507,"tags":{"traffic_calming":"chicane"}},
 {"lat":9.602308,"lon":76.731963,"tags":{"traffic_calming":"chicane"}},

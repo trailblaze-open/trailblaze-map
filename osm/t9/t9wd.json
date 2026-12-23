@@ -304,6 +304,8 @@
 {"lat":8.956385,"lon":76.706548,"tags":{"ford":"yes"}},
 {"lat":8.957077,"lon":76.855015,"tags":{"ford":"yes"}},
 {"lat":8.957095,"lon":76.861777,"tags":{"highway":"path","smoothness":"impassable"}},
+{"lat":8.957446,"lon":76.848159,"tags":{"ford":"yes"}},
+{"lat":8.957615,"lon":76.848225,"tags":{"ford":"yes"}},
 {"lat":8.957958,"lon":76.8561,"tags":{"ford":"yes"}},
 {"lat":8.958797,"lon":76.674711,"tags":{"railway":"level_crossing","name":"Kundara Mukkada Railway Gate"}},
 {"lat":8.958918,"lon":76.839399,"tags":{"ford":"yes"}},

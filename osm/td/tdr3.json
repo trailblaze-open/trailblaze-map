@@ -36,6 +36,7 @@
 {"lat":12.901488,"lon":77.700444,"tags":{"traffic_calming":"bump"}},
 {"lat":12.901816,"lon":77.699911,"tags":{"traffic_calming":"bump"}},
 {"lat":12.90192,"lon":77.706408,"tags":{"railway":"level_crossing"}},
+{"lat":12.902024,"lon":77.718905,"tags":{"ford":"yes"}},
 {"lat":12.906464,"lon":77.697977,"tags":{"highway":"crossing","traffic_calming":"hump"}},
 {"lat":12.908642,"lon":77.705761,"tags":{"railway":"level_crossing"}},
 {"lat":12.908647,"lon":77.705824,"tags":{"railway":"level_crossing"}},
