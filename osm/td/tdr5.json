@@ -76,6 +76,8 @@
 {"lat":13.229275,"lon":77.563374,"tags":{"ford":"yes"}},
 {"lat":13.229829,"lon":77.690445,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":13.230559,"lon":77.69067,"tags":{"railway":"level_crossing"}},
+{"lat":13.245774,"lon":77.612875,"tags":{"traffic_calming":"bump"}},
+{"lat":13.246193,"lon":77.613018,"tags":{"traffic_calming":"bump"}},
 {"lat":13.247569,"lon":77.556276,"tags":{"railway":"level_crossing"}},
 {"lat":13.247583,"lon":77.556326,"tags":{"railway":"level_crossing"}},
 {"lat":13.25689,"lon":77.617153,"tags":{"traffic_calming":"hump"}},

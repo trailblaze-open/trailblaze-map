@@ -15,6 +15,5 @@
 {"lat":12.982604,"lon":76.228957,"tags":{"barrier":"toll_booth"}},
 {"lat":12.982795,"lon":76.229116,"tags":{"barrier":"toll_booth"}},
 {"lat":12.992294,"lon":76.073724,"tags":{"railway":"level_crossing"}},
-{"lat":12.992755,"lon":76.081997,"tags":{"railway":"level_crossing"}},
-{"lat":12.999242,"lon":76.102194,"tags":{"railway":"level_crossing"}}
+{"lat":12.992755,"lon":76.081997,"tags":{"railway":"level_crossing"}}
 ]
