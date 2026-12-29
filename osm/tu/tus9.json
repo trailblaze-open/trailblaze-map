@@ -74,7 +74,7 @@
 {"lat":25.599175,"lon":85.195545,"tags":{"railway":"level_crossing"}},
 {"lat":25.599212,"lon":85.195565,"tags":{"railway":"level_crossing"}},
 {"lat":25.624431,"lon":85.104369,"tags":{"highway":"crossing","traffic_calming":"table"}},
-{"lat":25.625546,"lon":85.104095,"tags":{"highway":"residential","smoothness":"very_bad","name":"VIP Road"}},
+{"lat":25.625536,"lon":85.10408,"tags":{"highway":"residential","smoothness":"very_bad","name":"VIP Road"}},
 {"lat":25.625632,"lon":85.13,"tags":{"barrier":"toll_booth"}},
 {"lat":25.625676,"lon":85.130014,"tags":{"barrier":"toll_booth"}},
 {"lat":25.625716,"lon":85.130026,"tags":{"barrier":"toll_booth"}},

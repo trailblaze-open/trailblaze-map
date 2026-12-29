@@ -20,6 +20,5 @@
 {"lat":32.156423,"lon":75.118821,"tags":{"ford":"yes"}},
 {"lat":32.156469,"lon":75.066315,"tags":{"railway":"level_crossing"}},
 {"lat":32.159346,"lon":75.068649,"tags":{"railway":"level_crossing"}},
-{"lat":32.165247,"lon":75.005368,"tags":{"ford":"yes"}},
-{"lat":32.167491,"lon":75.075453,"tags":{"railway":"level_crossing"}}
+{"lat":32.165247,"lon":75.005368,"tags":{"ford":"yes"}}
 ]

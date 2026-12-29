@@ -160,6 +160,8 @@
 {"lat":11.031982,"lon":76.889712,"tags":{"traffic_calming":"bump"}},
 {"lat":11.034179,"lon":76.9911,"tags":{"railway":"level_crossing"}},
 {"lat":11.034236,"lon":76.991136,"tags":{"railway":"level_crossing"}},
+{"lat":11.03424,"lon":76.931908,"tags":{"highway":"track","smoothness":"horrible"}},
+{"lat":11.03429,"lon":76.931801,"tags":{"highway":"track","smoothness":"horrible"}},
 {"lat":11.036691,"lon":76.952242,"tags":{"railway":"level_crossing"}},
 {"lat":11.037633,"lon":76.879379,"tags":{"traffic_calming":"bump"}},
 {"lat":11.037713,"lon":76.87927,"tags":{"traffic_calming":"bump"}},

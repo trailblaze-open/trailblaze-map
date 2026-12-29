@@ -161,6 +161,8 @@
 {"lat":23.311955,"lon":88.317614,"tags":{"railway":"level_crossing"}},
 {"lat":23.314392,"lon":88.319089,"tags":{"railway":"level_crossing"}},
 {"lat":23.314481,"lon":88.31899,"tags":{"railway":"level_crossing"}},
+{"lat":23.316861,"lon":88.523586,"tags":{"barrier":"farmland","railway":"level_crossing"}},
+{"lat":23.316866,"lon":88.523624,"tags":{"railway":"level_crossing"}},
 {"lat":23.317467,"lon":88.455051,"tags":{"railway":"level_crossing"}},
 {"lat":23.319339,"lon":88.321694,"tags":{"railway":"level_crossing"}},
 {"lat":23.319364,"lon":88.321616,"tags":{"railway":"level_crossing"}},
