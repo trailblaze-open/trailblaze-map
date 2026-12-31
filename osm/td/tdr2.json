@@ -89,7 +89,6 @@
 {"lat":12.805577,"lon":77.76275,"tags":{"ford":"yes"}},
 {"lat":12.808042,"lon":77.697821,"tags":{"traffic_calming":"hump"}},
 {"lat":12.808324,"lon":77.784017,"tags":{"highway":"primary","smoothness":"very_bad"}},
-{"lat":12.809306,"lon":77.857238,"tags":{"ford":"yes"}},
 {"lat":12.813608,"lon":77.785029,"tags":{"highway":"primary","smoothness":"very_bad"}},
 {"lat":12.815394,"lon":77.873689,"tags":{"ford":"yes"}},
 {"lat":12.816233,"lon":77.860859,"tags":{"traffic_calming":"rumble_strip"}},

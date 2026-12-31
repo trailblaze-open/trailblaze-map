@@ -88,6 +88,8 @@
 {"lat":10.08156,"lon":76.34005,"tags":{"railway":"level_crossing"}},
 {"lat":10.08391,"lon":76.612003,"tags":{"ford":"yes"}},
 {"lat":10.085119,"lon":76.619717,"tags":{"ford":"yes"}},
+{"lat":10.085578,"lon":76.461222,"tags":{"ford":"yes"}},
+{"lat":10.085803,"lon":76.460832,"tags":{"ford":"yes"}},
 {"lat":10.088125,"lon":76.499429,"tags":{"highway":"speed_camera","maxspeed":"80"}},
 {"lat":10.089725,"lon":76.497963,"tags":{"highway":"speed_camera","maxspeed":"80"}},
 {"lat":10.090992,"lon":76.626254,"tags":{"ford":"yes"}},

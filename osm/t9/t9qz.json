@@ -130,6 +130,7 @@
 {"lat":8.391671,"lon":77.094703,"tags":{"barrier":"toll_booth"}},
 {"lat":8.393082,"lon":76.995112,"tags":{"ford":"yes"}},
 {"lat":8.394667,"lon":77.103895,"tags":{"railway":"level_crossing"}},
+{"lat":8.397355,"lon":77.107133,"tags":{"ford":"yes"}},
 {"lat":8.399683,"lon":77.097236,"tags":{"railway":"level_crossing"}},
 {"lat":8.404264,"lon":77.092239,"tags":{"railway":"level_crossing"}},
 {"lat":8.405219,"lon":77.005587,"tags":{"ford":"yes"}},

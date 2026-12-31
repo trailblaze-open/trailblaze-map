@@ -1,6 +1,8 @@
 [
 {"lat":17.768741,"lon":75.378445,"tags":{"railway":"level_crossing"}},
 {"lat":17.790403,"lon":75.390085,"tags":{"railway":"level_crossing"}},
+{"lat":17.844027,"lon":75.41392,"tags":{"ford":"yes"}},
 {"lat":17.846339,"lon":75.403555,"tags":{"railway":"level_crossing"}},
+{"lat":17.872994,"lon":75.410588,"tags":{"ford":"yes"}},
 {"lat":17.914425,"lon":75.405222,"tags":{"railway":"level_crossing"}}
 ]
