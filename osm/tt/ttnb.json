@@ -32,6 +32,7 @@
 {"lat":28.234457,"lon":77.212839,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":28.240647,"lon":77.116903,"tags":{"barrier":"toll_booth"}},
 {"lat":28.240704,"lon":77.116846,"tags":{"barrier":"toll_booth"}},
+{"lat":28.241978,"lon":77.281145,"tags":{"railway":"level_crossing"}},
 {"lat":28.249065,"lon":77.290096,"tags":{"barrier":"toll_booth"}},
 {"lat":28.249107,"lon":77.290827,"tags":{"barrier":"toll_booth"}},
 {"lat":28.266495,"lon":77.32165,"tags":{"railway":"level_crossing"}},

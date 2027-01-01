@@ -1,4 +1,7 @@
 [
+{"lat":12.345037,"lon":78.45695,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.345706,"lon":78.455608,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.353589,"lon":78.444834,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":12.357001,"lon":78.497262,"tags":{"railway":"level_crossing"}},
 {"lat":12.357009,"lon":78.497211,"tags":{"railway":"level_crossing"}},
 {"lat":12.367673,"lon":78.498193,"tags":{"ford":"yes"}},

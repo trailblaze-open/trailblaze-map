@@ -18,7 +18,11 @@
 {"lat":12.384911,"lon":78.07799,"tags":{"traffic_calming":"bump"}},
 {"lat":12.385699,"lon":78.076767,"tags":{"traffic_calming":"bump"}},
 {"lat":12.401055,"lon":78.392162,"tags":{"barrier":"toll_booth","name":"Nagampatti Toll Plaza"}},
+{"lat":12.41032,"lon":78.385993,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.411405,"lon":78.384872,"tags":{"traffic_calming":"rumble_strip"}},
+{"lat":12.41498,"lon":78.381291,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":12.420579,"lon":78.048839,"tags":{"traffic_calming":"bump"}},
 {"lat":12.420981,"lon":78.048662,"tags":{"traffic_calming":"bump"}},
+{"lat":12.428977,"lon":78.367784,"tags":{"traffic_calming":"rumble_strip"}},
 {"lat":12.477695,"lon":78.187855,"tags":{"ford":"yes"}}
 ]
